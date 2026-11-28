@@ -3,18 +3,17 @@
 </p>
 
 <h1 align="center">¡Hola, soy Miguel! 👋</h1>
-<p align="center"><b>Backend Developer (Python · FastAPI) · Cloud · RPA & Machine Learning</b><br>Medellín, Colombia 🇨🇴</p>
+<p align="center"><b>Backend Developer (Python · FastAPI) · Cloud · RPA</b><br>Medellín, Colombia 🇨🇴</p>
 
-<p align="center"><a href="#-english-version">🇬🇧 English version below</a></p>
 
-## 👨‍💻 Sobre mí
+## 🖥️ Sobre mí
 
-Desarrollador backend enfocado en construir **APIs, automatizaciones (RPA) y soluciones de datos** que resuelven problemas reales de negocio.
+Desarrollador backend enfocado en construir **APIs, Automatizaciones (RPA) y Soluciones de datos** que resuelven problemas reales de negocio.
 
-- 🐍 Construyo servicios y APIs con **Python y FastAPI**, conectados a PostgreSQL y MongoDB.
-- 🤖 Automatizo procesos empresariales de punta a punta: conciliaciones, reportes, integraciones entre sistemas y descargas desde portales web.
-- 📈 Desarrollo **modelos de pronóstico** y plataformas analíticas con frontend en Angular.
-- ☁️ Despliego con **Docker** y servicios cloud, buscando arquitecturas limpias y mantenibles.
+- 🐍 ***Construyo*** serviciosy APIs con **Python y FastAPI**, integrados con cualquier motor de bases de datos (SQL o NoSQL).
+- 🤖 ***Automatizo*** procesos empresariales de punta a punta: Conciliaciones, reportes, integraciones entre sistemas y ejecución de tareas repetitivas en plataformas web.
+- 📈 ***Desarrollo*** modelos de pronóstico y plataformas analíticas con **Frontend en Angular**.
+- ☁️ ***Despliego*** con **Docker** y servicios cloud, buscando arquitecturas limpias y mantenibles.
 
 ## 🛠️ Stack
 
@@ -34,29 +33,16 @@ Desarrollador backend enfocado en construir **APIs, automatizaciones (RPA) y sol
 | [**FastAPI-Projects**](https://github.com/M-P4rdo/FastAPI-Projects) | APIs REST: gestión de productos (MongoDB) y gestión de usuarios con autenticación y migraciones (PostgreSQL + Alembic) | FastAPI · MongoDB · PostgreSQL |
 | [**Python-Scripts-Toolkit**](https://github.com/M-P4rdo/Python-Scripts-Toolkit) | 13 patrones de arquitectura de software en Python, en expansión con conectores, utilidades y plantillas reutilizables | Python |
 
-## 🔭 En qué estoy trabajando
+## 🔭 Lo que encontrarás en mi GitHub
 
-Estoy publicando versiones genéricas de proyectos reales en los que he trabajado. **Próximamente:**
+Aquí encontrarás versiones genéricas y demostrativas de proyectos basados en soluciones que he desarrollado en entornos reales.
 
-- 🤖 **Python-Automation-Labs**: RPAs de conciliación contable, facturación electrónica, reportes e integraciones.
-- 📈 **Sales-Forecast-Platform**: plataforma web (FastAPI + Angular) de pronóstico de ventas e inventario.
-- 🌎 **Market-Intelligence-Platform**: participación de mercado frente a ventas propias.
-- 🕷️ **Web-Scraping-Labs**: scrapers útiles para cualquier empresa (precios, licitaciones, indicadores…).
-- 🧠 **Machine-Learning-Labs**: modelos de pronóstico, detección de anomalías y redes neuronales.
-- 📊 **Dashboard templates**: plantillas de dashboards web y Power BI.
-
----
-
-## 🇬🇧 English version
-
-**Hi, I'm Miguel!** Backend developer from Medellín, Colombia, focused on building **APIs, business process automation (RPA) and data solutions**.
-
-- 🐍 I build services and APIs with **Python and FastAPI**, backed by PostgreSQL and MongoDB.
-- 🤖 I automate end-to-end business processes: accounting reconciliations, reporting, system integrations and web portal downloads.
-- 📈 I develop **forecasting models** and analytics platforms with Angular frontends.
-- ☁️ I ship with **Docker** and cloud services, aiming for clean, maintainable architectures.
-
-**Currently working on:** publishing generic versions of real-world projects — RPA labs, a sales forecasting platform, a market intelligence platform, web scraping labs, machine learning labs, and web / Power BI dashboard templates.
+- 🤖 **Python-Automation-Labs**: RPAs de conciliación contable, facturación electrónica, generación de reportes e integración de sistemas.
+- 📈 **Sales-Forecast-Platform**: plataforma web (FastAPI + Angular) para el pronóstico de ventas y la gestión de inventarios.
+- 🌎 **Market-Intelligence-Platform**: soluciones para analizar la participación de mercado y comparar el desempeño frente a las ventas propias.
+- 🕷️ **Web-Scraping-Labs**: herramientas de extracción y procesamiento de información web para cualquier entorno (precios, licitaciones, indicadores…).
+- 🧠 **Machine-Learning-Labs**: modelos de pronóstico, detección de anomalías y redes neuronales aplicados a problemas reales.
+- 📊 **Dashboard templates**: plantillas de dashboards web y Power BI para análisis, visualización y seguimientos.
 
 ---
 
