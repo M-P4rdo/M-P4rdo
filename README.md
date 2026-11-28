@@ -57,3 +57,15 @@ Estoy publicando versiones genéricas de proyectos reales en los que he trabajad
 - ☁️ I ship with **Docker** and cloud services, aiming for clean, maintainable architectures.
 
 **Currently working on:** publishing generic versions of real-world projects — RPA labs, a sales forecasting platform, a market intelligence platform, web scraping labs, machine learning labs, and web / Power BI dashboard templates.
+
+---
+
+## 📊 Actividad · Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M-P4rdo&layout=compact&hide_border=true" height="160">
+</p>
+
+## 📫 Contacto · Contact
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-M--P4rdo-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/M-P4rdo)
