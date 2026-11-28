@@ -33,3 +33,14 @@ Desarrollador backend enfocado en construir **APIs, automatizaciones (RPA) y sol
 |---|---|---|
 | [**FastAPI-Projects**](https://github.com/M-P4rdo/FastAPI-Projects) | APIs REST: gestión de productos (MongoDB) y gestión de usuarios con autenticación y migraciones (PostgreSQL + Alembic) | FastAPI · MongoDB · PostgreSQL |
 | [**Python-Scripts-Toolkit**](https://github.com/M-P4rdo/Python-Scripts-Toolkit) | 13 patrones de arquitectura de software en Python, en expansión con conectores, utilidades y plantillas reutilizables | Python |
+
+## 🔭 En qué estoy trabajando
+
+Estoy publicando versiones genéricas de proyectos reales en los que he trabajado. **Próximamente:**
+
+- 🤖 **Python-Automation-Labs**: RPAs de conciliación contable, facturación electrónica, reportes e integraciones.
+- 📈 **Sales-Forecast-Platform**: plataforma web (FastAPI + Angular) de pronóstico de ventas e inventario.
+- 🌎 **Market-Intelligence-Platform**: participación de mercado frente a ventas propias.
+- 🕷️ **Web-Scraping-Labs**: scrapers útiles para cualquier empresa (precios, licitaciones, indicadores…).
+- 🧠 **Machine-Learning-Labs**: modelos de pronóstico, detección de anomalías y redes neuronales.
+- 📊 **Dashboard templates**: plantillas de dashboards web y Power BI.
