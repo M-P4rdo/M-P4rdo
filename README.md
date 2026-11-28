@@ -5,12 +5,13 @@
 <h1 align="center">¡Hola, soy Miguel! 👋</h1>
 <p align="center"><b>Backend Developer (Python · FastAPI) · Cloud · RPA</b><br>Medellín, Colombia 🇨🇴</p>
 
+<p align="center"><a href="#-english-version">🇬🇧 English version below</a></p>
 
 ## 🖥️ Sobre mí
 
 Desarrollador backend enfocado en construir **APIs, Automatizaciones (RPA) y Soluciones de datos** que resuelven problemas reales de negocio.
 
-- 🐍 ***Construyo*** serviciosy APIs con **Python y FastAPI**, integrados con cualquier motor de bases de datos (SQL o NoSQL).
+- 🐍 ***Construyo*** servicios y APIs con **Python y FastAPI**, integrados con cualquier motor de bases de datos (SQL o NoSQL).
 - 🤖 ***Automatizo*** procesos empresariales de punta a punta: Conciliaciones, reportes, integraciones entre sistemas y ejecución de tareas repetitivas en plataformas web.
 - 📈 ***Desarrollo*** modelos de pronóstico y plataformas analíticas con **Frontend en Angular**.
 - ☁️ ***Despliego*** con **Docker** y servicios cloud, buscando arquitecturas limpias y mantenibles.
@@ -43,6 +44,26 @@ Aquí encontrarás versiones genéricas y demostrativas de proyectos basados en 
 - 🕷️ **Web-Scraping-Labs**: herramientas de extracción y procesamiento de información web para cualquier entorno (precios, licitaciones, indicadores…).
 - 🧠 **Machine-Learning-Labs**: modelos de pronóstico, detección de anomalías y redes neuronales aplicados a problemas reales.
 - 📊 **Dashboard templates**: plantillas de dashboards web y Power BI para análisis, visualización y seguimientos.
+
+---
+
+## 🇬🇧 English version
+
+**Hi, I'm Miguel!** Backend developer from Medellín, Colombia, focused on building **APIs, automations (RPA) and data solutions** that solve real business problems.
+
+- 🐍 ***I build*** services and APIs with **Python and FastAPI**, integrated with any database engine (SQL or NoSQL).
+- 🤖 ***I automate*** end-to-end business processes: reconciliations, reporting, system integrations and repetitive tasks on web platforms.
+- 📈 ***I develop*** forecasting models and analytics platforms with **Angular frontends**.
+- ☁️ ***I deploy*** with **Docker** and cloud services, aiming for clean, maintainable architectures.
+
+**What you'll find on my GitHub:** generic, demo versions of projects based on solutions I have built in real-world environments.
+
+- 🤖 **Python-Automation-Labs**: RPAs for accounting reconciliation, electronic invoicing, report generation and system integration.
+- 📈 **Sales-Forecast-Platform**: web platform (FastAPI + Angular) for sales forecasting and inventory management.
+- 🌎 **Market-Intelligence-Platform**: tools to analyze market share and compare performance against your own sales.
+- 🕷️ **Web-Scraping-Labs**: tools to extract and process web data for any environment (prices, tenders, indicators…).
+- 🧠 **Machine-Learning-Labs**: forecasting models, anomaly detection and neural networks applied to real problems.
+- 📊 **Dashboard templates**: web and Power BI dashboard templates for analysis, visualization and tracking.
 
 ---
 
