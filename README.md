@@ -44,3 +44,16 @@ Estoy publicando versiones genéricas de proyectos reales en los que he trabajad
 - 🕷️ **Web-Scraping-Labs**: scrapers útiles para cualquier empresa (precios, licitaciones, indicadores…).
 - 🧠 **Machine-Learning-Labs**: modelos de pronóstico, detección de anomalías y redes neuronales.
 - 📊 **Dashboard templates**: plantillas de dashboards web y Power BI.
+
+---
+
+## 🇬🇧 English version
+
+**Hi, I'm Miguel!** Backend developer from Medellín, Colombia, focused on building **APIs, business process automation (RPA) and data solutions**.
+
+- 🐍 I build services and APIs with **Python and FastAPI**, backed by PostgreSQL and MongoDB.
+- 🤖 I automate end-to-end business processes: accounting reconciliations, reporting, system integrations and web portal downloads.
+- 📈 I develop **forecasting models** and analytics platforms with Angular frontends.
+- ☁️ I ship with **Docker** and cloud services, aiming for clean, maintainable architectures.
+
+**Currently working on:** publishing generic versions of real-world projects — RPA labs, a sales forecasting platform, a market intelligence platform, web scraping labs, machine learning labs, and web / Power BI dashboard templates.
